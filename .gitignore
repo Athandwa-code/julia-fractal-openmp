@@ -1,0 +1,8 @@
+# Compiled binary
+fractal
+
+# Generated images (regenerate by running the program)
+output/*.ppm
+
+# OS files
+.DS_Store
